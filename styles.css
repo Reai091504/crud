@@ -1,0 +1,219 @@
+h2 {
+  text-align: center;
+  font-size: 24px;
+  font-family: arial;
+  font-style: italic;
+}
+
+
+body > table {
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+table.list {
+  width: 100%;
+}
+
+.list {
+  margin-bottom: 24px;
+}
+
+th {
+  background-color: #e6f2ff;
+  padding: 8px;
+}
+
+td.right {
+  vertical-align: top;
+}
+
+/* Make the left column (add form) wider */
+body > table > tbody > tr > td:first-child,
+body > table > tr > td:first-child {
+  width: 35%;
+  min-width: 320px;
+  vertical-align: top;
+}
+
+/* Allow the right column to take the remaining space */
+body > table > tbody > tr > td.right,
+body > table > tr > td.right {
+  width: 65%;
+}
+
+td,
+th {
+  border: 1px solid #b7b7b7;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even),
+table.list thead > tr {
+  background-color: lightgray;
+}
+
+.line {
+  padding-left: 10px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 6px 0;
+  display: inline-block;
+  border: 1px solid black;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type="submit"],
+button {
+  width: 200px;
+  color: #000;
+  background-color: #cce6ff;
+  padding: 10px 14px;
+  margin: 6px 6px 6px 0;
+  border: 1px solid #8cbbe6;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+form div.form-action-buttons {
+  text-align: center;
+}
+
+a {
+  cursor: pointer;
+  text-decoration: underline;
+  color: #0056b3;
+  margin-right: 8px;
+}
+
+label.validation-error {
+  color: red;
+  margin-left: 8px;
+  font-style: italic;
+}
+
+.hide {
+  display: none;
+}
+
+.pangalan {
+  padding-top: 5px;
+  padding-left: 10px;
+  width: 95%;
+  font-weight: bold;
+}
+
+.batch-actions {
+  font-size: 20px;
+}
+
+
+/* Batch Edit panel */
+#multiEdit h3 {
+  margin: 8px 0 12px;
+}
+
+#editList {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.editor-card {
+  border: 1px solid black;
+  border-radius: 6px;
+  padding: 10px;
+  background: #fafafa;
+  margin-bottom: 20px;
+}
+
+.editor-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+
+.editor-row label {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+
+/* Layout: constrain columns and enable scrolling to prevent push-down */
+#tableForm {
+  display: block;
+  max-height: 85vh;
+  overflow: auto;
+}
+
+#addForm,
+#multiEdit,
+#batchAdd {
+  display: block;
+  max-height: 85vh;
+  overflow: auto;
+}
+
+/* Keep table header visible while scrolling */
+#employeeList thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+
+/* Prevent the right table from widening; wrap long content */
+#employeeList {
+  table-layout: fixed;
+  width: 100%;
+}
+
+#employeeList th,
+#employeeList td {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Column sizing to keep layout stable */
+#employeeList th:first-child,
+#employeeList td:first-child { /* checkbox */
+  width: 20px;
+}
+
+#employeeList th:nth-child(2),
+#employeeList td:nth-child(2) { /* Full Name */
+  width: 35%;
+}
+
+#employeeList th:nth-child(3),
+#employeeList td:nth-child(3) { /* Age */
+  width: 10%;
+}
+
+#employeeList th:nth-child(4),
+#employeeList td:nth-child(4) { /* Student ID */
+  width: 20%;
+}
+
+#employeeList th:nth-child(5),
+#employeeList td:nth-child(5) { /* Grade Level */
+  width: 15%;
+}
+
+#employeeList th:nth-child(6),
+#employeeList td:nth-child(6) { /* Action */
+  width: 100px;
+}
+
+
